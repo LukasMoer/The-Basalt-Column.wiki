@@ -1,6 +1,6 @@
 
 
-<img align="left" src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/zeichnung-1.png"  width="200"  />
+<img align="left" src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/zeichnung-1.png"  width="150"  />
 
 # The Basalt Column
 
