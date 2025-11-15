@@ -1,0 +1,2 @@
+I'm Lukas, a passionate enthusiast of physics, programming, and mineral collecting. This blog brings all these interests together- Let's explore, understand and appreciate the fascinating world of minerals through hands-on experiments, data analysis and programming!
+![Calcite](https://github.com/LukasMoer/The-Basalt-Column/blob/main/calcit.png)
