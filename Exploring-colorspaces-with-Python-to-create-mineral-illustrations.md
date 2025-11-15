@@ -35,7 +35,7 @@ This is what the output would look like, by an example of a beautiful Dioptase s
 <p align="center"><i>Photo of a dioptase specimen (left) and the output of the program (right).</i></p>
 
 
-For displaying the processed image, i used a little trick to make the process of drawing easier for me.</p> <!-- /wp:paragraph --> <!-- wp:paragraph --> <p>I have a total of 384 available colors, but the majority of these are merely variations created by shading the 46 base colored pencils with graphite pencils of different hardness levels. It is way more efficient to first apply the fully saturated colors and then add a second layer using graphite pencils to achieve shading and tonal variations- rather than applying each tonal variation as an individual color
+For displaying the processed image, i used a little trick to make the process of drawing easier for me. I have a total of 384 available colors, but the majority of these are merely variations created by shading the 46 base colored pencils with graphite pencils of different hardness levels. It is way more efficient to first apply the fully saturated colors and then add a second layer using graphite pencils to achieve shading and tonal variations- rather than applying each tonal variation as an individual color
 
 <p align="center">
 <img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/illustration/splitup.png" width=550 align="center"></p>
@@ -63,15 +63,15 @@ In a figure above, the color palette was plotted as points within the RGB colors
 <img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/illustration/b9493b6d-c84f-470e-a4fb-e2a4e5fbd69c.png" width=700 align="center"></p>
 <p align="center"><i>PCA of the available colors in the colorspace</i></p>
 
-We can now see that the point cloud takes the shape of a bicone! Often, these principal components—the axes of the projection planes—carry meaningful interpretations. In our case, it's quite clear: the first principal component corresponds to lightness, while the second and third components together define hue and chroma.
+We can now see that the point cloud takes the shape of a bicone! Often, these principal components (the axes of the projection planes) carry meaningful interpretations. In our case, it's quite clear: the first principal component corresponds to lightness, while the second and third components together define hue and chroma.
 
 From this new perspective, we can observe two interesting things.
 
-First, there appears to be a gap in hue. In the right figure, a 'slice' seems to be missing from the circular distribution—specifically between green and yellow. A colored pencil with a delicate yellow-green shade, something like `#B7CR4B`, is absent. Maybe intentional, because such a hue can be easily obtained by blending other colors anyways? 
+First, there appears to be a gap in hue. In the right figure, a 'slice' seems to be missing from the circular distribution, specifically between green and yellow. A colored pencil with a delicate yellow-green shade, something like `#B7CR4B`, is absent. Maybe intentional, because such a hue can be easily obtained by blending other colors anyways? 
 
-The other notable feature is how dense the point cloud becomes at low saturation, especially at low brightness levels. In the left plot, we can see the dark peak of the cone— like a pole where many dark gray colors converge. I wasn't aware there are so many different types of gray, particularly dark ones, yet they all appear almost identical. And that's a problem!
+The other notable feature is how dense the point cloud becomes at low saturation, especially at low brightness levels. In the left plot, we can see the dark peak of the cone, like a pole where many dark gray colors converge. I wasn't aware there are so many different types of gray, particularly dark ones, yet they all appear almost identical. And that's a problem!
 
-When processing particularly dark, hazy areas of a photo, each pixel may have a slightly different color due to noise, lighting conditions, and other factors. Our program will now select the best-fitting gray from its extensive palette, with each shade having a slightly different hue. While the difference between a dark gray with a hint of violet and one with a touch of lavender for example is barely noticeable in the final result, the color-pencil-only version is heavily affected by colorful noise—something I like to refer to as "Migraine Artifacts".
+When processing particularly dark, hazy areas of a photo, each pixel may have a slightly different color due to noise, lighting conditions, and other factors. Our program will now select the best-fitting gray from its extensive palette, with each shade having a slightly different hue. While the difference between a dark gray with a hint of violet and one with a touch of lavender for example is barely noticeable in the final result, the color-pencil-only version is heavily affected by colorful noise - something I like to refer to as "Migraine Artifacts".
 
 <p align="center">
 <img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/illustration/35effc1d-eed9-4c8f-aedf-6dd90dfcb815.png" width=450 align="center"></p>
