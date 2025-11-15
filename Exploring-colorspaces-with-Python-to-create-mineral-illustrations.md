@@ -67,7 +67,7 @@ We can now see that the point cloud takes the shape of a bicone! Often, these pr
 
 From this new perspective, we can observe two interesting things.
 
-First, there appears to be a gap in hue. In the right figure, a 'slice' seems to be missing from the circular distribution, specifically between green and yellow. A colored pencil with a delicate yellow-green shade, something like `#B7CR4B`, is absent. Maybe intentional, because such a hue can be easily obtained by blending other colors anyways? 
+First, there appears to be a gap in hue. In the right figure, a 'slice' seems to be missing from the circular distribution, specifically between green and yellow. A colored pencil with a delicate yellow-green shade, something like `#B7CE4B`, is absent. Maybe intentional, because such a hue can be easily obtained by blending other colors anyways? 
 
 The other notable feature is how dense the point cloud becomes at low saturation, especially at low brightness levels. In the left plot, we can see the dark peak of the cone, like a pole where many dark gray colors converge. I wasn't aware there are so many different types of gray, particularly dark ones, yet they all appear almost identical. And that's a problem!
 
