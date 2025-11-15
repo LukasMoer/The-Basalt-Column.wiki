@@ -1,4 +1,4 @@
-![Calcite](https://github.com/LukasMoer/The-Basalt-Column/blob/main/zeichnung-1.png | width=10))
+![logo](https://github.com/LukasMoer/The-Basalt-Column/blob/main/zeichnung-1.png | width=10)
 **Welcome to The Basalt Column, a unique column about programming and data analysis, with a focus on minerals.**
 
 I'm Lukas, a passionate enthusiast of physics, programming, and mineral collecting. This blog brings all these interests together- Let's explore, understand and appreciate the fascinating world of minerals through hands-on experiments, data analysis and programming!
