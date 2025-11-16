@@ -25,7 +25,14 @@ That’s the whole idea behind the method. You start with some big virtual block
 
 Apparently this trick already has a name. Wikipedia calls it the “silhouette technique,” and the final shape you get is known as the visual hull.
 
-# Hardware
+# Setup
+All it takes is a camera (a simple webcam is sufficient for our purposes). The background should have a color that contrasts clearly with the mineral.
+For each photograph, the object is rotated by a constant angular increment. In the simplest setup, this rotation can be performed carefully by hand. In more advanced implementations, a servo motor combined with automatic camera triggering may be used.
 
-All it takes is a camera (a webcam is sufficient for our purposes).
+I chose a design between: To ensure precise rotational steps, I used a wooden gear as a platform and fixed each position with a small locking pin. The components are still moved manually, but the gear mechanism guarantees accurate alignment.
+
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/3dscan/aufbau.png" width=300 align="center"></p>
+<p align="center"><i>My Setup</i></p>
 
