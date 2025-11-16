@@ -25,3 +25,7 @@ That’s the whole idea behind the method. You start with some big virtual block
 
 Apparently this trick already has a name. Wikipedia calls it the “silhouette technique,” and the final shape you get is known as the visual hull.
 
+# Hardware
+
+All it takes is a camera (a webcam is sufficient for our purposes).
+
