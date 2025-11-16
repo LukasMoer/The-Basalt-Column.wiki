@@ -6,7 +6,7 @@
 
 <b>Welcome to The Basalt Column, a unique column about programming and data analysis, with a focus on minerals.</b>
 <br><br><br>
-My name is Lukas and I'm very passionate of physics, programming, and mineral collecting. These projects brings all these interests together. Explore, understand and appreciate the fascinating world of minerals through hands-on experiments, data analysis and programming!
+My name is Lukas and I'm very passionate of physics, programming, and mineral collecting. The presented projects here brings all these interests together. Explore, understand and appreciate the fascinating world of minerals through hands-on experiments, data analysis and programming!
 <img src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/calcit.png"  width="700"  />
 <br>
 **Contents**:
