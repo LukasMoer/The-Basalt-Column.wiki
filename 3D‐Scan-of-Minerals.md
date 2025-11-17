@@ -44,5 +44,33 @@ The most time intense step is to turn each image turning it into a black&white m
 
 We are basically looking at the shadows of the object here. And once we realize that, the big flaw of this technique jumps right out at us: shadows don't show pits, dents, dips and craters on the surface. The silhouette looks the same whether there’s a hollow there or not. Shadows only tell use what sticks out. I'd like to cite Aldo Laurentini here: "_In general, identifying a nonconvex object using a silhouette-based approach implies neglecting some features of its surface_" (1994). Luckily, many rocks and mineral specimen are convex in their shape (at least in my collection). Geodes are problematic however.
 
+To create the actual 3D model, i will use the free software OpenSCAD. Geometries are created here solely by text commands. But how to get from a few images to a script of commands? A little pyhon script could do that! For each image, a set of points shall be extracted, which defines the silhouette. 
 
-   
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/3dscan/boundary.gif" width=300 align="center"></p>
+<p align="center"><i>Extracting a set of points from the image</i></p>
+
+The very first white pixel in the image serves as a starting point. From there on, we check every neighbouring pixel weither it is on boundary of the white bulk. If so, it must not be occupied by another point already. Once we stumble over the starting point again, we are done. OpenSCAD will use these points later to draw and extrude a polygon. For that purpose, we will write hardcoded commands into a text document and insert the data we just obtained.
+
+But now there is another problem: The mineral is placed on a little rotating disk. So when the disk spins, the mineral is rotated around the axis of the disk, not around its own axis (which would run through its center of mass). As a result all images are afflicted by some offset which has to be compensated. All we need to do to line them up is to compute the geometric center of each white blob and shift all points until the center of gravity is in the origin.
+
+That means every picture you take is shifted by some amount. The whole thing wobbles around the camera like a kid on an off-center merry-go-round. And all those offsets have to be corrected afterward if you want the silhouettes to line up properly. Otherwise you’re carving your model based on a dancing shadow.
+
+Rotation vs Spin. The Object is placed on the turning plate, and is rotating around the axis of the turning table, not around its own (which would go through its center of mass). In other words the center of rotation and the geometric center are offset So all images are afflicted by some offset which has to be compensated. 
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/3dscan/offset.gif" width=300 align="center"></p>
+<p align="center"><i>Rotation axis not going through geometric center of the object </i></p>
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/3dscan/nooffset.gif" width=300 align="center"></p>
+<p align="center"><i>Rotation axis going through geometric center of the object</i></p>
+
+Now nothing stands in our way anymore to insert the commands into OpenSCAD and let it generate the model. Once rendered, we can save it as a STL-File.
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/3dscan/screenshot.jpg" width=500 align="center"></p>
+<p align="center"><i>Rendered 3D model in OpenSCAD</i></p>   
+
+Done! We use the STL file now. We can import it to any 3D graphics software, use it for animations, color it, draw on it, print it on a 3D-printer, apply a texture...Here are some examples of my 3D-scanned specimen:
