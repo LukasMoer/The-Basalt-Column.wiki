@@ -44,7 +44,7 @@ The most time intense step is to turn each image turning it into a black&white m
 
 We are basically looking at the shadows of the object here. And once we realize that, the big flaw of this technique jumps right out at us: shadows don't show pits, dents, dips and craters on the surface. The silhouette looks the same whether there’s a hollow there or not. Shadows only tell use what sticks out. I'd like to cite Aldo Laurentini here: "_In general, identifying a nonconvex object using a silhouette-based approach implies neglecting some features of its surface_" (1994). Luckily, many rocks and mineral specimen are convex in their shape (at least in my collection). Geodes are problematic however.
 
-To create the actual 3D model, i will use the free software OpenSCAD. Geometries are created here solely by text commands. But how to get from a few images to a script of commands? A little pyhon script could do that! For each image, a set of points shall be extracted, which defines the silhouette. 
+To create the actual 3D model, i will use the free software OpenSCAD. Geometries are created here solely by text commands. But how to get from a few images to a script of commands? A little <a href="https://github.com/LukasMoer/The-Basalt-Column/blob/main/3dscan/3dscan.py">pyhon script</a> could do that! For each image, a set of points shall be extracted, which defines the silhouette. 
 
 
 <p align="center">
@@ -74,3 +74,7 @@ Now nothing stands in our way anymore to insert the commands into OpenSCAD and l
 <p align="center"><i>Rendered 3D model in OpenSCAD</i></p>   
 
 Done! We use the STL file now. We can import it to any 3D graphics software, use it for animations, color it, draw on it, print it on a 3D-printer, apply a texture...Here are some examples of my 3D-scanned specimen:
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/3dscan/finished.jpg" width=500 align="center"></p>
+<p align="center"><i>Examples of finished 3D models: Amethyst (left), Chalkopyrite (right top), Orthoclase (right bottom)</i></p>   
