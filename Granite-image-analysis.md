@@ -40,7 +40,9 @@ and $f_i$ are the normalized distributions with the condition $\sum f = 1$. We w
 <img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/granite/hist_components.png" width=400 align="center"></p>
 <p align="center"><i>Comoponents of the fit</i> </p>
 
-We get obtain the following composition as a result:
+We obtain the following composition as a result:
 * 58% Feldspar
 * 30% Quarz
 * 12% Biotite
+
+# Autoco
