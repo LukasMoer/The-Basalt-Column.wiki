@@ -45,4 +45,14 @@ We obtain the following composition as a result:
 * 30% Quarz
 * 12% Biotite
 
-# Autoco
+# Autocorrelation
+The autocorrelation of a signal (e.g. an image, a height profile, a voltage signal) is defined as the convolution with itself. But I rather like to think of it as this: How well does a signal still match a copy of itself, if you shift it for a distance $\tau$? Here is a little visualization for two different images:
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/granite/autocorellation.gif" width=250 align="center"></p>
+<p align="center"><i>Visualization of convolution for two different images</i> </p>
+ 
+The images are multiplied with their own copies. Since a black pixel equals a value of 0 and a white pixel is 1, the image resulting from multiplication can only become darker than the original. The overall brightness of the resulting image is the autocorrelation for a given shift. The dependency of this overall brightness on the shift $\tau$ is called the autocorrelation function.
+
+Note how the first image with the small grains flashes up in a moment overlap! This is very typical for autocorelation functions, the brightness decays very rapidly, so that you only see a brief flash here. Eventually it becomes overall a bit darker, and the details mash up. The image below however still remains quite true to the original. After all, the less is going on in the image, the less change is noticeable when moving away from a point. In the extreme case of a plain white image, nothing would change at all. 
+
+Does that mean the autocorelation function can be used to estimate the average feature size?! It absolutely does and its a wonderful method!!
