@@ -70,7 +70,26 @@ I think these 5.8mm are indeed representative.
 
 # Fourier Transformation
 
+Lastly, we will take a look the isotropy of this granite by using 2D Fourier transformation. When we talk about isotropy, we mean that the features in the material have no preferred orientation and look more or less the same in every direction.
 
+Granite is isotropic due to the conditions under which it forms. It crystallizes from magma that cools slowly at depth, never getting near the surface. The lithostatic pressure, i.e. the weight of all the rock above, is exerted equally from all directions, much like hydrostatic pressure in a fluid. Under such symmetric conditions, the mineral grains grow without any prefered direction.
+
+However, things become more interesting under certain tectonic situations where the forces are not the same from every direction and the rock experiences stress. The grains can be deformed and flattened by the stress, resulting in a structure with a preferred orientation. This is how gneiss forms. And if in addition, temperatures rise high enough during this process, the granite to partially melts and recrystallize. This is how migmatite forms. Both gneiss and migmatite have an anisotropic structure
+
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/granite/metamorph.jpg" width=600align="center"></p>
+<p align="center"><i>Left: Migmatite. Right: Gneiss.</i> 
+<p align="center"><sup> Sources: Legt image: User “Dake~Commonswiki.” (2005). View of polished Migmatite Colibri. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Migmatite_colibri.jpg License: CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0 . Right image: Grobe, H. (2019). Gneis with mica. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Gneis-mica-shist_hg.jpg License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0</sup> </p>
+
+You can recognize a certain alignment of the grains in both images, but it is more pronounced for the migmatite. But that's just a qualitative observation, which you cant place in a scatter plot. We need to mold this into a single number, into some kind of metric. For that purpose, i used the 2D-Fourier transformation. I obtained the following power spectra from the images by using the free software Gwyddion. 
+
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/granite/fourier.png" width=600 align="center"></p>
+<p align="center"><i>Fourier transform of granite (left), gneiss (middle) and migmatite (right). </i> </p>
+
+They all look like round white spots with a smooth but still distinctive boundary. We can outline these features with ellipses and measure their axis ratios. And with these, we have a single number to summarize the isotropy of the image! The obtained aspect ratios listed in the figure above are very representative of our visual observation: Granite is isotropic, the displayed gneiss is still somewhat isotropic and the migmatite is definitively anistotropic, with an aspect ratio of 2.1.
 
 # References
 
