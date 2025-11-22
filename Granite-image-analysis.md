@@ -52,5 +52,30 @@ The images are multiplied with their own copies. Since a black pixel equals a va
 
 Note how the first image with the small grains flashes up in a moment overlap! This is very typical for autocorelation functions, the brightness decays very rapidly, so that you only see a brief flash here. Eventually it becomes overall a bit darker, and the details mash up. The image below however still remains quite true to the original. After all, the less is going on in the image, the less change is noticeable when moving away from a point. In the extreme case of a plain white image, nothing would change at all. 
 
-Does that mean the autocorelation function can be used to estimate the average feature size?! It absolutely does and it's a wonderful method! I wrote a little pythons script for the computation via discrete Fourier transform and utilizing the convolution theorem.
+Does that mean the autocorelation function can be used to estimate the average feature size?! It absolutely does and it's a wonderful method! It can be used in Atomic Force Microscopy to quantify the size of nanostructures [1,2]. Another interresting example is the automatic measurement of sand's grainsize by images [2]. 
 
+I wrote a little pythons script for the computation of the Autocorellation function via discrete Fourier transform and utilizing the convolution theorem. The metric we want is the so-called correlation-length. It is defined as the distance after which the autocorrelation function decreased down to 1/e$\approx$7% of its starting value. The correlation length is then multiplied by a factor 3-4 to obtain the crystal size (unfortunately this factor is quite a source of uncertainty)
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/granite/acf.png" width=350 align="center"></p>
+<p align="center"><i>Computed autocorrelation function</i> </p>
+
+For my Photo, the obtained result for the grainsize is **(5.8** $\pm$ **1.7)mm**. Is this plausible? We can easily verify that by draing a 5.8 mm scale bar into the photo and see weither it overall matches the size of the grains:
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/granite/scalecheck.png" width=250 align="center"></p>
+<p align="center"><i>Calculated grain size as a red bar, compared to the granite's grains</i> </p>
+
+I think these 5.8mm are indeed representative.
+
+# Fourier Transformation
+
+
+
+# References
+
+[1] Gredig, T., Silverstein, E. A. & Byrne, M. P. (2013). Height-Height Correlation Function to Determine Grain Size in Iron Phthalocyanine Thin Films. Journal Of Physics Conference Series, 417, 012069. https://doi.org/10.1088/1742-6596/417/1/012069
+
+[2] Labat, S., Guichet, C., Thomas, O., Gilles, B. & Marty, A. (2002). Microstructural analysis of AU/NI multilayers interfaces by SAXS and STM. Applied Surface Science, 188(1–2), 182–187. https://doi.org/10.1016/s0169-4332(01)00739-5
+
+[3] Cheng, Z., & Liu, H. (2015). Digital grain-size analysis based on autocorrelation algorithm. Sedimentary Geology, 327, 21–31. https:/doi.org/10.1016/j.sedgeo.2015.07.008
