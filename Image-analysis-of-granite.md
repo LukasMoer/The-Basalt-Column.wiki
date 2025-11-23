@@ -89,7 +89,7 @@ You can recognize a certain alignment of the grains in both images, but it is mo
 <img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/granite/fourier.png" width=600 align="center"></p>
 <p align="center"><i>Fourier transform of granite (left), gneiss (middle) and migmatite (right). </i> </p>
 
-They all look like round white spots with a smooth but still distinctive boundary. We can outline these features with ellipses and measure their axis ratios. And with these, we have a single number to summarize the isotropy of the image! The obtained aspect ratios listed in the figure above are very representative of our visual observation: Granite is isotropic, the displayed gneiss is still somewhat isotropic and the migmatite is definitively anistotropic, with an aspect ratio of 2.1.
+They all look like round white spots with a smooth but still distinctive boundary. We can outline these features with ellipses and measure their axis ratios. And with these, we have a single number to summarize the isotropy of the image! The obtained aspect ratios listed in the figure above are very representative of our visual observation: Our Granite is mostly isotropic, the displayed gneiss is still somewhat isotropic and the migmatite is definitively anistotropic, with an aspect ratio of 2.1.
 
 # References
 
