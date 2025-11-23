@@ -11,4 +11,5 @@ My name is Lukas and I'm very passionate of physics, programming, and mineral co
 <br>
 **Contents**:
 * <a href="https://github.com/LukasMoer/The-Basalt-Column/wiki/Exploring-colorspaces-with-Python-to-create-mineral-illustrations">Exploring colorspaces with Python to create mineral illustrations</a>
-* <a href="https://github.com/LukasMoer/The-Basalt-Column/wiki/3D‐Scan-of-Minerals">3D Scan of Minerals</a>
+* <a href="https://github.com/LukasMoer/The-Basalt-Column/wiki/3D‐Scan-of-Minerals">3D Scan of minerals</a>
+* <a href="https://github.com/LukasMoer/The-Basalt-Column/wiki/3D‐Scan-of-Minerals](https://github.com/LukasMoer/The-Basalt-Column/wiki/Granite-image-analysis">Image analysis of granite</a>
