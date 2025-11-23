@@ -54,7 +54,7 @@ Note how the first image with the small grains flashes up in a moment of overlap
 
 Does that mean the autocorelation function can be used to estimate the average feature size?! It absolutely does and it's a wonderful method! It can be used in Atomic Force Microscopy to quantify the size of nanostructures [1,2]. Another interresting example is the automatic measurement of sand's grainsize by images [2]. 
 
-I wrote a little pythons script for the computation of the Autocorellation function via discrete Fourier transform and utilizing the convolution theorem. The metric we want is the so-called correlation length $\xi$. It is defined as the distance after which the autocorrelation function decreased down to 1/e≈37% of its starting value. The correlation length is then multiplied by a factor 3-4 to obtain the crystal size (unfortunately this factor is quite a source of uncertainty)
+I wrote a little <a href="https://github.com/LukasMoer/The-Basalt-Column/blob/main/granite/autocorellation.py">pythons script</a> for the computation of the Autocorellation function via discrete Fourier transform and utilizing the convolution theorem. The metric we want is the so-called correlation length $\xi$. It is defined as the distance after which the autocorrelation function decreased down to 1/e≈37% of its starting value. The correlation length is then multiplied by a factor 3-4 to obtain the crystal size (unfortunately this factor is quite a source of uncertainty)
 
 <p align="center">
 <img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/granite/acf.png" width=350 align="center"></p>
