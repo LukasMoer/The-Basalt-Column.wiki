@@ -2,7 +2,7 @@ The image below shows a specimen of Magnetite, one of the minerals with the stro
 
 <p align="center">
 <img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/fieldscan/magnetit.png" width=400 align="center"></p>
-<p align="center"><i>My specimen of magnetite</i></p>
+<p align="center"><i>My specimen of magnetite from Oruro, Bolivia.</i></p>
 
 I found a wonderful work by Hirokuni Oda and others from 2024: They moved a magnetic field sensor (a tunneling magnetoresistance sensor) along a thin section of basalt rock and scanned the magnetic field, line by line. The resulting image was amazing! Next to a normal photo of the sample, a colorful map of the magnetic field strenght is presented, in which you can recognize spatial flucuations of the field. I made a symbolic sketch, to give a rough idea of such a visualization. To see the actual scans, check out the paper by Oda et al.: https://doi.org/10.1186/s40623-024-02118-0
 
@@ -25,7 +25,7 @@ But there is a way more easier way to do this: Put a little led-lamp on the phon
 
 At this point, I also tried using a Hall-Sensor module for the Arduino instead of the phone, in hopes that it would have a better sensitivity and accuracy than the phone's sensor. However, the phone's sensitivity was still better.
 
-We now measure the position of the sample and the magnetic field independently, but still need to connect these two sets of data i.e. assign a field strength to each position. But there is a simple solution: Timestamps! Both the logging app on the phone and the webcam record data with a timestamp. Since both the computer and the phone get their current time from the network time protocoll, we can assume they are both reasonably synchronized. I used a little python script to read the images and extract the position, as well as to find the corresponding field strength in the sensor data.
+We measure the position of the sample and the magnetic field independently, but still need to connect these two sets of data i.e. assign a field strength to each position. But there is a simple solution: Timestamps! Both the logging app on the phone and the webcam record data with a timestamp. Since both the computer and the phone get their current time from the network time protocoll, we can assume they are both reasonably synchronized. I used a little python script to read the images and extract the position, as well as to find the corresponding field strength in the sensor data.
 
 The mineral specimen must be moved translatory only, which means it must not be rotated. Otherwise, we wouldnt be able to tell where the measurement was taken. For that purpose I drew a grid onto the cardboard and also put the mineral on a coaster. I can now move the coaster with the mineral on it and keep it aligned with the gridlines, to prevent any rotation. Also, the gridlines are a good aid to maintain equidistant points.
 
@@ -34,6 +34,15 @@ The mineral specimen must be moved translatory only, which means it must not be 
 <p align="center"><i>Rotation of the sample distorts the results because the sensor has as a different relative position to the sample then</i></p>
 
 # Results
+It was a hassle to do the scan manually. The sample has to be moved carefully, precisiely and most of all quickly, because the phone is logging all the time and if you dawdle, the file would grow very big soon. Also, each time you take photo, the ambient light must be switched off for better contrast. It took me multiple attempts, and each attempt took around 30 minutes. Well, that's the price to pay for the lack of sophistication in this setup. But the outcome was incredibly rewarding:
+  
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/fieldscan/Bz.png" width=700 align="center"></p>
+<p align="center"><i>Scatterplot of the magnetic field strength in z-direction (Symbol: Bz), measured at many points</i></p>
+
+The magnetic field **B** is a vector field, meaning it does not just have a magnitude but also a direction in each point, which is charakterized by a component in each direction: the x,y and z component.  We just consider the z-component of the field here, so the one that is pointing out of the plane.
+For the x- and y-direction, we could use a 2D vector field plot:
+
 
 
 # References
