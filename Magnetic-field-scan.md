@@ -40,9 +40,21 @@ It was a hassle to do the scan manually. The sample has to be moved carefully, p
 <img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/fieldscan/Bz.png" width=700 align="center"></p>
 <p align="center"><i>Scatterplot of the magnetic field strength in z-direction (Symbol: Bz), measured at many points</i></p>
 
-The magnetic field **B** is a vector field, meaning it does not just have a magnitude but also a direction in each point, which is charakterized by a component in each direction: the x,y and z component.  We just consider the z-component of the field here, so the one that is pointing out of the plane.
+The magnetic field (Symbol: $\vec B$) is a vector field, meaning it does not just have a magnitude but also a direction in each point, which is charakterized by a component in each direction: the x, y and z component.  We just consider the z-component of the field here, so the one that is pointing out of the plane.
 For the x- and y-direction, we could use a 2D vector field plot:
 
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/fieldscan/vectorfield.png" width=500 align="center"></p>
+<p align="center"><i>Plot of the x- and y-components of the magnetic field </i></p>
+
+The influence of earth's magnetic field and any other static ambient fields has been removed, by measuring the magentic field background in the absence of the sample and substracting the obtained value from the results.
+
+# Discussion
+Frankly, I hoped that more details, like the local field of the individual crystals, would be distinguishable. Instead, we just get one collective blurry field. I suppose the resolution is just too low.the spacing between the points is around 5mm. Also, the distance to the sensor might play a role.
+
+It is possible that all crystals are magnetized in the same direction. Because when magnetite crystallizes out of a melt, the tiny magnetic dipoles on an atomic scale line up with Earth's magnetic field. This alignment is very robust, as all these microscopic dipoles influence each other to stick to the collective formation. It can only be disbanded if the crystal is heated up to a temperature, at which the thermal "wiggling" of the microscopic dipoles becomes too violent to still keep any orientation. The original alignment may also be lost if a strong magnetic field is applied to the crystals. If a specimen had previous owners, chances are they tried out a magnet on it and altered the magnetization in the process.  
+
+But otherwise, magnetite crystals can preserve the direction of Earth’s magnetic field at the very moment they formed. You may have heard that Earth’s magnetic field has flipped its polarity many times over geological history. That was found by analyzing the magnetization of magnetic minerals in igneous rock!
 
 
 # References
