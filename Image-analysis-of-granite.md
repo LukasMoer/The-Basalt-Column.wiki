@@ -1,4 +1,4 @@
-The following image the polished surface of granite. The the image size corresponds to 9 cm x 9 cm.
+The following image shows a polished granite surface. The the image size corresponds to 9 cm x 9 cm.
 <p align="center">
 <img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/granite/granit_9cm.png" width=400 align="center"></p>
 <p align="center"></p>
