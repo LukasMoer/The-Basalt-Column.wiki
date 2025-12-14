@@ -4,7 +4,10 @@ In electron microscopy, there is a technique called electron backscatter diffrac
 <p align="center"><i>Example of a crystal orientation map, for a steel surface. Source: Tiberio, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, via Wikimedia Commons</i></p>
 
 I really like the idea of mapping crystals orientation that way. It's a bit like having a complementary political worldmap to a topographic map. 
-But let's put scanning electron microscopy aside for now, and focus on the orientation mapping aspect. What if we take this concept on a  macroscopic scale? Instead of mapping the orientation of microscopic crystallites in a flat sample, we could map the orientation of bigger, well-grown (idiomorphic) crystals, clustered in a mineral specimen!
+But let's put scanning electron microscopy aside for now, and focus on the orientation mapping aspect. What if we apply this concept on a  macroscopic scale? Instead of mapping the orientation of microscopic crystallites in a flat sample, we could map the orientation faces of bigger, well-grown (idiomorphic) crystals, clustered in a mineral specimen!
+
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/idea.png" width=400 align="center"></p>
+<p align="center"><i>Idea: A map for the direction in which the individual crystal faces are pointing. (Albite Specimen, from Zillertal, Austria)</i></p>
 
 For a long time, studying the shape and symmetry of crystals was one of the only ways to deduce statements about their microstructure. Only the discovery of X-ray diffraction (XRD) techniques in the 1910's allowed to finally examine how the atoms are really arranged in a crystal. Nevertheless much of the framework of modern crystallography, for example Bravais lattices, Space Groups or  Miller Indices, was already developed in the pre-XRD era!
 
