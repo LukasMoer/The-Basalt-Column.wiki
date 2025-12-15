@@ -4,17 +4,21 @@ In electron microscopy, there is a technique called electron backscatter diffrac
 <p align="center"><i>Example of a crystal orientation map, for a steel surface. Source: Tiberio, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, via Wikimedia Commons</i></p>
 
 I really like the idea of mapping crystals orientation that way. It's a bit like having a complementary political worldmap to a topographic map. 
-But let's put scanning electron microscopy aside for now, and focus on the orientation mapping aspect. What if we apply this concept on a  macroscopic scale? Instead of mapping the orientation of microscopic crystallites in a flat sample, we could map the orientation faces of bigger, well-grown (idiomorphic) crystals, clustered in a mineral specimen!
+But let's put scanning electron microscopy aside for now, and focus on the orientation mapping aspect. What if we apply this concept on a  macroscopic scale? Instead of microscopic crystallites in a flat sample, we examine larger crystals, which are visible to the naked eye, clustered on a mineral specimen. And instead of the crystal lattice orientation, we consider the orientation of the crystal's faces. This consideration would only be meaningful, if these faces are well pronounced and grew naturally (idiomorphic crystals) and are therefore at least somewhat related to the inner structure.
 
-<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/idea.png" width=400 align="center"></p>
-<p align="center"><i>Idea: Making a map for the direction in which the individual crystal faces are pointing. (Albite from Zillertal, Austria)</i></p>
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/idea2.png" width=400 align="center"></p>
+<p align="center"><i>Idea: Making a map where the color indicates the direction in which the individual crystal faces are pointing</i></p>
+
+Its not a new idea- such maps were introduced 1996 by Krishnamurthy and Levoy and are called "normal maps".
+
+You may argue that the individual crystals are embedded randomly in the matrix, so the crystal faces are going to point in any directions. A map would be quite useless in this case. For that reason, i will stick to mineral specimen, which are covered densely with crystals, so that a prefered direction can be expected due to intergrowth and twinning. But not too densely covered, that the crystals cant grow to their desired shape anymore, as it would be the case in granite. 
 
 For a long time, studying the shape and symmetry of crystals was one of the only ways to deduce statements about their microstructure. Only the discovery of X-ray diffraction (XRD) techniques in the 1910's allowed to finally examine how the atoms are really arranged in a crystal. Nevertheless much of the framework of modern crystallography, for example Bravais lattices, Space Groups or  Miller Indices, was already developed in the pre-XRD era!
 
 <p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/kristallformen.png" width=500 align="center"></p>
 <p align="center"><i>Shapes of epidote crystals. From a very fascinating work of crystal morphology from 1916: an atlas of mineral crystal shapes. Source: Goldschmidt, V. (1916). Atlas der Krystallformen: Tafeln. Band III. Carl Winters Universitätsbuchhandlung Heidelberg. https://archive.org/details/atlasderkrystalltaf03gold/page/n3/mode/2up </i></p>
 
-Back then, the shape of crystals was usually surveyed with a goniometer, as seen below. You shine light on the crystal from a certain angle and measure in which angle you see a bright reflection through the little telescope. But that apparatus is only practical for single crystals. Also, its a painstaking process. The drawback, of course, is that such instruments are useful only for single crystals, and the process is painstakingly slow.
+Back then, the shape of crystals was usually surveyed with a goniometer, as seen below. You shine light on the crystal from a certain angle and measure in which angle you see a bright reflection through the little telescope. But that apparatus is only practical for single crystals. The drawback, of course, is that such instruments are useful only for single crystals, and the procedure is quite painstaking.
 
 <p align="center"><img  src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Britannica_Goniometer_Horizontal-Circle.png" width=340 align="center"></p>
 <p align="center"><i>Gonimeter for measuring the orientation of crystal faces. Source: Encyclopedia Britannica (1911), 11th ed., Vol. 12, p. 234</i></p>
@@ -56,7 +60,8 @@ Here is what we do: We begin with a black canvas, i.e. an array with the same di
 
 Here is the resulting image:
 
-
+# References
+Krishnamurthy, V., & Levoy, M. (1996). Fitting Smooth Surfaces to Dense Polygon Meshes. Stanford Computer Graphics Lab’s Archive of Technical Publications. http://www.graphics.stanford.edu/papers/surfacefitting/surf_fit.pdf
 
 
 
