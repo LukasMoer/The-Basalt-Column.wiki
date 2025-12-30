@@ -45,7 +45,11 @@ After taking the photos, the next step is to prepare them in GIMP for processing
 To do this, we import all images from the directory using File/Open as Layers. We then use the crop tool to isolate the sphere, applying the same crop to all layers at once. The result is a stack of square images, each with a side length equal to the diameter of the sphere.
 We want to save all these images at once, preferably with sequential filenames such as 1.png, 2.png, etc. For this, we use File/Export As and save the layers collectively as an .ORA file. These are like ZIP archives containing all layers as numbered PNG images. All we need to do is to unpack it into a subdirectory, which we shall name “spheres.”
 
-Let's move on to the actual specimen images. Here, we make only modest adjustments: I just enhanced the contrast and made sure that the bright pixels in the image are actually the glints of the crystal faces and not bright regions of the matrix. We then use Image/Scale Image to reduce the resolution to a reasonable size. Since we are working with dozens of images, an unnecessarily high resolution would only increase the computational load without adding useful information. Finally, the layers are exported as .ORA files again.
+Let's move on to the actual specimen images. Here, we make only modest adjustments: I just enhanced the contrast and made sure that the bright pixels in the image are actually the glints of the crystal faces and not bright regions of the matrix. We then use Image/Scale Image to reduce the resolution to a reasonable size. Since we are working with dozens of images, an unnecessarily high resolution would only increase the computational load without adding useful information. Finally, the layers are exported as .ORA files again and unpacked into a subdirectory which we shall name "images".
+
+
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/rti_directories.jpg" width=400 align="center"></p>
+<p align="center"><i>Ready to run the program! We got a subdirectory for the sphere images, for the specimen images and can run the python program to process these</i></p>
 
 # Processing in python
 
@@ -71,7 +75,14 @@ Here is what we do: We begin with a black canvas, i.e. an array with the same di
 
 # Results
 
-Here is the resulting image for epidote:
+Here is the resulting image for epidote. It's gorgeous!
+
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/epidote.jpg" width=400 align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/result_epidote.jpg" width=400 align="center"></p>
+<p align="center"><i>Normal map of the epidote specimen</i></p>
+
+Is there any prefered direction? In order to tell, i counted how many pixels are highlighted in each individual direction and visualized the result in a scatterplot below. X- amd Y-position, as well as the color indicate the direction of light. The point size represents the number of highlighted pixels.  
+My assumption here is, that this number of pixels is related to the prevalence of a certain direction. But there is a catch! The images just show the projected face area, so if a crystal face is perpendicular to the image plane, its area vanishes on the image. Thus, we ned to account for that with a factor 1/cos($\theta$)  
+
 
 # References
 Krishnamurthy, V., & Levoy, M. (1996). Fitting Smooth Surfaces to Dense Polygon Meshes. Stanford Computer Graphics Lab’s Archive of Technical Publications. http://www.graphics.stanford.edu/papers/surfacefitting/surf_fit.pdf
