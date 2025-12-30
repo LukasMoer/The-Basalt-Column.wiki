@@ -83,6 +83,8 @@ Here is the resulting image for epidote. It's gorgeous!
 Is there any prefered direction? In order to tell, i counted how many pixels are highlighted in each individual direction and visualized the result in a scatterplot below. X- amd Y-position, as well as the color indicate the direction of light. The point size represents the number of highlighted pixels.  
 My assumption here is, that this number of pixels is related to the prevalence of a certain direction. But there is a catch! The images just show the projected face area, so if a crystal face is perpendicular to the image plane, its area vanishes on the image. Thus, we ned to account for that with a factor 1/cos($\theta$)  
 
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/scatter.jpg" width=400 align="center"></p>
+<p align="center"><i>Scatter plot showing the distribution of crystal face areas, represented by the size of points</i></p>
 
 # References
 Krishnamurthy, V., & Levoy, M. (1996). Fitting Smooth Surfaces to Dense Polygon Meshes. Stanford Computer Graphics Lab’s Archive of Technical Publications. http://www.graphics.stanford.edu/papers/surfacefitting/surf_fit.pdf
