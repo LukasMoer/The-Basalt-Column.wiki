@@ -26,11 +26,16 @@ Back then, the shape of crystals was usually surveyed with a goniometer, as seen
 So the question becomes: How do we determine the orientations of individual idiomorphic crystals within a polycrystalline sample?
 
 # Setup 
-I recently saw a documentary on tv, of how archeologists mounted a camera on a tripod and took mutliple  photos of a weathered relief, shining light from different angles on it. The purpose is to make subtle details more visible. This method is called "Reflectance Transformation Imaging" (RTI). So far so good, but how do they tell from which angle they shined the light on? Easy! You just place a reflective sphere next to the object! In the photos, the position of the specular highlight on the sphere directly reveals the azimuth and elevation of the light source. So simple yet effective!
+I recently saw a documentary on tv, of how archeologists mounted a camera on a tripod and took mutliple  photos of a weathered relief, shining light from different angles on it. The purpose is to make subtle details more visible. This method is called "Reflectance Transformation Imaging" (RTI). So far so good, but how do they tell from which angle they shined the light on? Easy! You just place a reflective sphere next to the object, e.g. a beaaring ball! In the photos, the position of the specular highlight on the sphere directly reveals the azimuth and elevation of the light source. So simple yet effective!
 
-The heritage foundation which developed this method provides a comprehensive tutorial, as well as software to process the images. But for our purposes, i will use the program GIMP to pre-process the photos and python to extract and visualize the data.
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/IMG_20251105_094109.jpg" width=350 align="center"></p>
+<p align="center"><i>The direction of the lightsource is indicated by the highlight on the small bearing ball</i></p>
 
- Its important that the background is black and that the crystals are very dark too. Epidote and Sphalerite are therefore very suitable candidates! Why is it important? Because we want a clear contrast between the specular highlights and the diffuse reflection of the crystal. White Albite crystals would be a very bad choice here for example. 
+
+The cultural heritage image foundation CHI which developed this method provides a comprehensive tutorial, as well as software to process the images. But for our purposes, i will use the program GIMP to pre-process the photos and python to extract and visualize the data. A black background and rather dark crystals are certainly an advantage, to get a clear contrast between the specular highlights and the diffuse reflection of the crystal. Epidote and Sphalerite are therefore very suitable candidates! 
+
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/rti_setup.png" width=600 align="center"></p>
+<p align="center"><i>Setup for taking the photos</i></p>
 
 
 # Preparation in GIMP
@@ -44,24 +49,36 @@ Let's move on to the actual specimen images. Here, we make only modest adjustmen
 
 # Processing in python
 
-What we want as a result is a single image that shows all crystal faces at once, each with a different color indicating its orientation. The direction can be expressed in polar coordinates (azimuth and inclination) or by a normal vector with components (x,y,z).
+What we want as a result is a single image that shows all crystal faces at once, each with a different color indicating its orientation. The direction can be expressed in polar coordinates (azimuth and inclination) or by a normal vector with components (n<sub>x</sub>,n<sub>y</sub>,n<sub>z</sub>.
 
 In computer graphics, it is standard practice to work with the normal vector and encode its components as colors using the following convention:
 
-x e[−1,+1] → R e [0,255]
+$$f : (n_x, n_y, n_z )^T \mapsto (R, G, B)^T$$
 
-y e[−1,+1] →  G e [0,255]
-
-z e[0,−1] → B: e [128,255]
+$$\begin{pmatrix}
+R  \\
+G \\
+B
+\end{pmatrix} =
+\begin{pmatrix}
+255 \cdot (n_x +1)/2 \\
+255 \cdot (n_yx +1)/2 \\
+128+127\cdot |n_z|
+\end{pmatrix}
+$$
 
 Here is what we do: We begin with a black canvas, i.e. an array with the same dimensions as the specimen images, but filled with zeros. For each photo, we first read the sphere image, for example ./spheres/001.png. From this image, we determine the direction of the light source and compute the corresponding color. Then we read the corresponding specimen image from ./specimen/001.png. We go through every pixel and check whether the value exceeds a certain threshold. If so, we color the pixel at the same position in the black canvas with the calculated color.
 
 # Results
 
-Here is the resulting image:
+Here is the resulting image for epidote:
 
 # References
 Krishnamurthy, V., & Levoy, M. (1996). Fitting Smooth Surfaces to Dense Polygon Meshes. Stanford Computer Graphics Lab’s Archive of Technical Publications. http://www.graphics.stanford.edu/papers/surfacefitting/surf_fit.pdf
+
+Wikipedia contributors. (2025, July 28). Normal mapping. Wikipedia. https://en.wikipedia.org/wiki/Normal_mapping
+
+Cultural Heritage Imaging Foundation. (n.d.). Reflectance Transformation Imaging (RTI). Retrieved December 30, 2025, from https://culturalheritageimaging.org/Technologies/RTI/
 
 
 
