@@ -26,7 +26,7 @@ Back then, the shape of crystals was usually surveyed with a goniometer, as seen
 So the question becomes: How do we determine the orientations of individual idiomorphic crystals within a polycrystalline sample?
 
 # Setup 
-I recently saw a documentary on tv, of how archeologists mounted a camera on a tripod and took mutliple  photos of a weathered relief, shining light from different angles on it. The purpose is to make subtle details more visible. This method is called "Reflectance Transformation Imaging" (RTI). So far so good, but how do they tell from which angle they shined the light on? Easy! You just place a reflective sphere next to the object, e.g. a beaaring ball! In the photos, the position of the specular highlight on the sphere directly reveals the azimuth and elevation of the light source. So simple yet effective!
+I recently saw a documentary on tv, of how archeologists mounted a camera on a tripod and took mutliple  photos of a weathered relief, shining light from different angles on it. The purpose is to make subtle details more visible. This method is called "Reflectance Transformation Imaging" (RTI). So far so good, but how do they tell from which angle they shined the light on? Easy! You just place a reflective sphere next to the object, e.g. a bearing ball! In the photos, the position of the specular highlight on the sphere directly reveals the azimuth and elevation of the light source. So simple yet effective!
 
 <p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/IMG_20251105_094109.jpg" width=350 align="center"></p>
 <p align="center"><i>The direction of the lightsource is indicated by the highlight on the small bearing ball</i></p>
@@ -81,10 +81,16 @@ Here is the resulting image for epidote. It's gorgeous!
 <p align="center"><i>Normal map of the epidote specimen</i></p>
 
 Is there any prefered direction? In order to tell, i counted how many pixels are highlighted in each individual direction and visualized the result in a scatterplot below. X- amd Y-position, as well as the color indicate the direction of light. The point size represents the number of highlighted pixels.  
-My assumption here is, that this number of pixels is related to the prevalence of a certain direction. But there is a catch! The images just show the projected face area, so if a crystal face is perpendicular to the image plane, its area vanishes on the image. Thus, we ned to account for that with a factor 1/cos($\theta$)  
+My underlying assumption here is that this number of pixels is related to the prevalence of faces in a given direction. But there is a catch! The images just show the projected face area, so if a crystal face is oriented perpendicular to the image plane, its area vanishes on the photo. Thus, we ned to account for that with a factor 1/cos($\theta$), where $\theta$ is the inclination in the spherical coordinate system.
 
 <p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/scatter.jpg" width=400 align="center"></p>
 <p align="center"><i>Scatter plot showing the distribution of crystal face areas, represented by the size of points</i></p>
+
+At the first sight we see some empty patches, particularly in the center and the horizontal, as the lightsource was obscured by the phone and its stand in these directions. In general, although 62 pictures where taken, providing 62 distinct illumination directions, the plot still appears sparsely populated. This can also be noticed in the normal map: A few faces are not represented, because there is no photo available where the lightsource is shining from the correct angle and thus not highlighting the crystal face. 
+
+At first glance, we notice several empty regions, particularly near the center and along the horizontal direction, as for those illumination angles, the light source was partially blocked by the phone and its stand.
+
+In general, although 62 pictures where taken, providing 62 distinct illumination directions, the plot still appears sparsely populated. This can also be noticed in the normal map above: Some crystal faces are still missing! For these faces, there was unfortunately no image in which the light source happened to be just at the appropriate angle to make them glare.
 
 # References
 Krishnamurthy, V., & Levoy, M. (1996). Fitting Smooth Surfaces to Dense Polygon Meshes. Stanford Computer Graphics Lab’s Archive of Technical Publications. http://www.graphics.stanford.edu/papers/surfacefitting/surf_fit.pdf
