@@ -111,7 +111,7 @@ There are 3 outliers: 3 circles which are larger than the rest, namely two purpl
 <p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/barchart.png" width=600 align="center"></p>
 <p align="center"><i>Projection-corrected number white pixels in each image, which was represented by the circle size in the scatter plot above. Each bar represents a crystal face orientation (indicated by color) and its height represents how prevalent this orientation is</i></p>
 
-An interesting detail would be the angle between these crystal faces! We can calculate them using the dot product between the normal vectors. But before doing that, there is one important caveat to consider: so far, our data did not consist of the actual normal vector!
+An interesting detail would be the angle between these crystal faces! We can calculate them using the dot product between the normal vectors.
 
 # References
 Krishnamurthy, V., & Levoy, M. (1996). Fitting Smooth Surfaces to Dense Polygon Meshes. Stanford Computer Graphics Lab’s Archive of Technical Publications. http://www.graphics.stanford.edu/papers/surfacefitting/surf_fit.pdf
