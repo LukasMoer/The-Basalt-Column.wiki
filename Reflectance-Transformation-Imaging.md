@@ -40,20 +40,25 @@ The cultural heritage image foundation CHI which developed this method provides 
 
 # Preparation in GIMP
 
-After taking the photos, the next step is to prepare them in GIMP for processing. We begin by creating a separate set of images that contains only the reflective sphere used to indicate the direction of the light source.
+After taking the photos, the next step is to prepare them in GIMP for processing. 
 
-To do this, we import all images from the directory using File/Open as Layers. We then use the crop tool to isolate the sphere, applying the same crop to all layers at once. The result is a stack of square images, each with a side length equal to the diameter of the sphere.
-We want to save all these images at once, preferably with sequential filenames such as 1.png, 2.png, etc. For this, we use File/Export As and save the layers collectively as an .ORA file. These are like ZIP archives containing all layers as numbered PNG images. All we need to do is to unpack it into a subdirectory, which we shall name “spheres.”
+Our first task here is to creating a separate set of images that contains only the reflective sphere used to indicate the direction of the light source. 
 
-Let's move on to the actual specimen images. Here, we make only modest adjustments: I just enhanced the contrast and made sure that the bright pixels in the image are actually the glints of the crystal faces and not bright regions of the matrix. We then use Image/Scale Image to reduce the resolution to a reasonable size. Since we are working with dozens of images, an unnecessarily high resolution would only increase the computational load without adding useful information. Finally, the layers are exported as .ORA files again and unpacked into a subdirectory which we shall name "images".
+To do this, we import all images at once from the directory using File/Open as Layers. We then use the crop tool to isolate the sphere, applying the same crop to all layers at once. The result is a stack of square images, each with a side length equal to the diameter of the sphere. I marked the highlight on the sphere in each individual image with red (#ff0000) color, using the bucket fill tool. 
+
+We can save all these images at once with sequential filenames such as 1.png, 2.png, etc by using File/Export As and saving the layers collectively as an .ORA file. These are like ZIP archives containing all layers as numbered PNG images. All we need to do is to unpack it into a subdirectory, which we shall name “spheres.”
+
+Let's move on to the actual specimen images. The goal is to turn every photo into a binary black & white image, by applying Colors/Treshold. The threshold value must be selected in such a way as to ensure that the white pixels actually represent reflections on crystal surfaces and not bright spots of the matrix or the background. We then use Image/Scale Image to reduce the resolution to a reasonable size. Since we are working with dozens of images, an unnecessarily high resolution would only increase the computational load without adding useful information.
+
+Finally, the layers are exported as .ORA files and unpacked into a subdirectory which we shall name "images".
 
 
 <p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/rti_directories.jpg" width=400 align="center"></p>
-<p align="center"><i>Ready to run the program! We got a subdirectory for the sphere images, for the specimen images and can run the python program to process these</i></p>
+<p align="center"><i>Done with the preparations! We got a subdirectory for the sphere images, for the specimen images and can run the python program to process these</i></p>
 
 # Processing in python
 
-What we want as a result is a single image that shows all crystal faces at once, each with a different color indicating its orientation. The direction can be expressed in polar coordinates (azimuth and inclination) or by a normal vector with components (n<sub>x</sub>,n<sub>y</sub>,n<sub>z</sub>.
+The desired result is a single image that shows all crystal faces at once, each with a different color indicating its orientation. The direction can be expressed in polar coordinates (azimuth and inclination) or by a normal vector with components $\vec n$ =(n<sub>x</sub>,n<sub>y</sub>,n<sub>z</sub>)<sup>T</sup>. 
 
 In computer graphics, it is standard practice to work with the normal vector and encode its components as colors using the following convention:
 
@@ -71,7 +76,16 @@ B
 \end{pmatrix}
 $$
 
-Here is what we do: We begin with a black canvas, i.e. an array with the same dimensions as the specimen images, but filled with zeros. For each photo, we first read the sphere image, for example ./spheres/001.png. From this image, we determine the direction of the light source and compute the corresponding color. Then we read the corresponding specimen image from ./specimen/001.png. We go through every pixel and check whether the value exceeds a certain threshold. If so, we color the pixel at the same position in the black canvas with the calculated color.
+A python script will make it happen! In the script, we begin with a "black canvas", i.e. an array with the same dimensions as the specimen images, but filled with zeros. For each photo, we first read the sphere image, for example ./spheres/001.png. From this image, the direction of the light source is determined by locating the specular highlight. Specifically, the centroid of all pixels marked in red is computed. 
+
+However, the direction of the light source itself is not what we are interested in. What we actually want is the surface normal of the crystal face that produces the specular reflection for that incoming light direction. The geometric relationship between these two directions is simple: the azimuth remains the same, while the inclination angle is halved.
+
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/angle.png" width=400 align="center"></p>
+<p align="center"><i>Note that the direction vector to the lightsource is not the same as the normal vector of the reflecting phases. </i></p>
+
+Next, we compute the corresponding color that represents this normal vector. Then we load the corresponding specimen image from ./specimen/001.png. We iterate over all pixels and check whether a pixel is white. If it is, we color the pixel at the same position in the black canvas used for the normal map with the calculated color. 
+
+This is repeated for all sphere-specimen image pairs.
 
 # Results
 
@@ -80,8 +94,8 @@ Here is the resulting image for epidote. It's gorgeous!
 <p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/epidote.jpg" width=400 align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/result_epidote.jpg" width=400 align="center"></p>
 <p align="center"><i>Normal map of the epidote specimen</i></p>
 
-Is there any prefered direction? In order to tell, i counted how many pixels are highlighted in each individual direction and visualized the result in a scatterplot below. X- amd Y-position, as well as the color indicate the direction of light. The point size represents the number of highlighted pixels.  
-My underlying assumption here is that this number of pixels is related to the prevalence of faces in a given direction. But there is a catch! The images just show the projected face area, so if a crystal face is oriented perpendicular to the image plane, its area vanishes on the photo. Thus, we ned to account for that with a factor 1/cos($\theta$), where $\theta$ is the inclination in the spherical coordinate system.
+Is there any prefered direction? In order to tell, i counted how many pixels are highlighted in each individual direction and visualized the result in a scatterplot below. X- amd Y-position, as well as the color indicate the direction of light. The point size represents the number of white  pixels in an image.  
+My underlying assumption here is that this number of white pixels is related to the prevalence of faces in a given direction. So if the number of pixels is high, it is implied that there is either a high number of small crystal faces or a small number a large crystal faces in that direction. But there is a catch! The images just show the projected face area, so if a crystal face is oriented perpendicular to the image plane, its area vanishes on the photo. Thus, we ned to account for that with a factor 1/cos($\theta$), where $\theta$ is the inclination in the spherical coordinate system.
 
 <p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/scatter.jpg" width=400 align="center"></p>
 <p align="center"><i>Scatter plot showing the distribution of crystal face areas, represented by the size of points</i></p>
@@ -90,7 +104,14 @@ At the first sight we see some empty patches, particularly in the center and the
 
 At first glance, we notice several empty regions, particularly near the center and along the horizontal direction, as for those illumination angles, the light source was partially blocked by the phone and its stand.
 
-In general, although 62 pictures where taken, providing 62 distinct illumination directions, the plot still appears sparsely populated. This can also be noticed in the normal map above: Some crystal faces are still missing! For these faces, there was unfortunately no image in which the light source happened to be just at the appropriate angle to make them glare.
+In general, although 62 pictures where taken, providing 62 distinct illumination directions, the plot still appears sparsely populated. This can also be noticed in the normal map above: Some crystal faces are still missing! For these faces, there was unfortunately no image in which the light source happened to be just at the appropriate angle for specular reflection.
+
+There are 3 outliers: 3 circles which are larger than the rest, namely two purple ones that are very close to each other, and a blue one. At first glance, it is not immediately apparent how overwhelmingly these points stand out from the rest. To illustrate this more clearly, I have also plotted the projection-corrected pixel counts in a bar chart:
+
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/barchart.png" width=600 align="center"></p>
+<p align="center"><i>Projection-corrected number white pixels in each image, which was represented by the circle size in the scatter plot above. Each bar represents a crystal face orientation (indicated by color) and its height represents how prevalent this orientation is</i></p>
+
+An interesting detail would be the angle between these crystal faces! We can calculate them using the dot product between the normal vectors. But before doing that, there is one important caveat to consider: so far, our data did not consist of the actual normal vector!
 
 # References
 Krishnamurthy, V., & Levoy, M. (1996). Fitting Smooth Surfaces to Dense Polygon Meshes. Stanford Computer Graphics Lab’s Archive of Technical Publications. http://www.graphics.stanford.edu/papers/surfacefitting/surf_fit.pdf
