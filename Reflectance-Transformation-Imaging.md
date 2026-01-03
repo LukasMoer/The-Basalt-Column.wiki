@@ -104,7 +104,7 @@ My underlying assumption here is that this number of white pixels is related to 
 
 At the first sight we see some empty patches, particularly in the center and the horizontal, as the lightsource was obscured by the phone and its stand in these directions. In general, although 62 pictures where taken, providing 62 distinct illumination directions, the plot still appears sparsely populated. This can also be noticed in the normal map: A few faces are not represented, because there is no photo available where the lightsource is shining from the correct angle and thus not highlighting the crystal face. 
 
-At first glance, we notice several empty regions, particularly near the center and along the horizontal direction, as for those illumination angles, the light source was partially blocked by the phone and its stand.
+At first glance, we notice several empty regions, particularly near the center and along the meridian from 0° to 180°. For those illumination angles, the light source was obscured by the phone and its stand.
 
 In general, although 62 pictures where taken, providing 62 distinct illumination directions, the plot still appears sparsely populated. This can also be noticed in the normal map above: Some crystal faces are still missing! For these faces, there was unfortunately no image in which the light source happened to be just at the appropriate angle for specular reflection.
 
