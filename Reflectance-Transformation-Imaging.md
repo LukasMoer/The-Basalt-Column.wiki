@@ -1,6 +1,6 @@
 
 <p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/pyrite.png" width=600 align="center"></p>
-<p align="center">
+<p align="center"><i>Normal map of pyrite deposits with tiny crystals. Obtained by RTI</i></p>
 
 # Motivation
 
