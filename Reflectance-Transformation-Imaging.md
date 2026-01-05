@@ -1,3 +1,9 @@
+
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/pyrite.png" width=600 align="center"></p>
+<p align="center">
+
+# Motivation
+
 In electron microscopy, there is a technique called electron backscatter diffraction. The basic idea is this: we fire a beam of electrons at a crystalline sample, and a small fraction of them scatter back after penetrating the surface. Because electrons behave not only as particles but also as waves, they are capable of typical wave phenomena such as diffraction and interference. Similar to X-ray diffraction, we get a diffraction patten, the so-called the so-called Kikuchi lines lines. The orientation of the crystal lattice can be obtained from this pattern. If we do that for every point on the surface, you can draw a map of the microstructure, with colors indicating the crystals orientation.
 
 <p align="center"><img  src="https://upload.wikimedia.org/wikipedia/commons/6/6c/EBSD_orientation_map_of_ferrous_lath_martensite.jpg" width=300 align="center"></p>
