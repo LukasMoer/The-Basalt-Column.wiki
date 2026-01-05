@@ -113,7 +113,20 @@ There are 3 outliers: 3 circles which are larger than the rest, namely two purpl
 <p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/barchart.png" width=600 align="center"></p>
 <p align="center"><i>Projection-corrected number white pixels in each image, which was represented by the circle size in the scatter plot above. Each bar represents a crystal face orientation (indicated by color) and its height represents how prevalent this orientation is</i></p>
 
-An interesting detail would be the angle between these crystal faces! We can calculate them using the dot product between the normal vectors.
+An interesting detail would be the angles between these 3 most prevalent crystal faces! We can calculate them using the dot product between their normal vectors. Let's call the normal vectors of these crystall faces $\vec n ^A$, $\vec n ^B$ and $\vec n ^C$
+
+<p align="center"><img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/rti/top3.png" width=400 align="center"></p>
+<p align="center"><i>The normal vectors of the 3 most prevalent crystal faces</i></p>
+
+We then obtain the angles
+
+$$\alpha_1 = cos^{-1}(\vec n ^A \cdot \vec n ^B) = 15.8°$$
+
+$$\alpha_2 = cos^{-1}(\vec n ^A \cdot \vec n ^C) = 18.3°$$
+
+$$\alpha_3 = cos^{-1}(\vec n ^B \cdot \vec n ^C) = 4.1°$$
+
+On the mineral database mindat.org, the article about epidote contains a 3D model for the typical morphology of an epidote crystal. It can be seen that the faces with the Miller indices (100),(101) and (201) make up most of the crystal surface. The angle between the (201) and (100) plane is around 22.5°, which is in good agreement with the obtained angle of 18°. The angle between $\vec n ^A$ and $\vec n ^C$ on the other hand is very small. Therefore both normal vectors probably represent one and the same crystal face but with the crystals slightly varying in orientation.
 
 # References
 Krishnamurthy, V., & Levoy, M. (1996). Fitting Smooth Surfaces to Dense Polygon Meshes. Stanford Computer Graphics Lab’s Archive of Technical Publications. http://www.graphics.stanford.edu/papers/surfacefitting/surf_fit.pdf
@@ -122,5 +135,5 @@ Wikipedia contributors. (2025, July 28). Normal mapping. Wikipedia. https://en.w
 
 Cultural Heritage Imaging Foundation. (n.d.). Reflectance Transformation Imaging (RTI). Retrieved December 30, 2025, from https://culturalheritageimaging.org/Technologies/RTI/
 
-
+Ralph, J., Von Bargen, D., Martynov, P., Zhang, J., Que, X., Prabhu, A., Morrison, S. M., Li, W., Chen, W., & Ma, X. (2025). Mindat.org: The open access mineralogy database to accelerate data-intensive geoscience research. American Mineralogist, 110(6), 833–844. [doi:10.2138/am-2024-9486](https://doi.org/10.2138/am-2024-9486).
 
