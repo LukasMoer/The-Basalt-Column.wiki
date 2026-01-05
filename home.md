@@ -14,5 +14,6 @@ My name is Lukas and I'm very passionate of physics, programming, and mineral co
 * <a href="https://github.com/LukasMoer/The-Basalt-Column/wiki/3D‐Scan-of-Minerals">3D Scan of minerals</a>
 * <a href="https://github.com/LukasMoer/The-Basalt-Column/wiki/Image-analysis-of-granite">Image analysis of granite</a>
 * <a href="https://github.com/LukasMoer/The-Basalt-Column/wiki/Magnetic-field-scan">Magnetic field scan of magnetite</a>
+*  <a href="https://github.com/LukasMoer/The-Basalt-Column/wiki/Reflectance-Transformation-Imaging>Reflectance transformation imaging of Epidote</a>
 
 
