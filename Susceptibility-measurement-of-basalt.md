@@ -1,6 +1,6 @@
 The idea behind magnetic susceptibility measurements is quite simple: We take a material, expose it to a magnetic field, and ask the question: How does it respond? From that, we can already learn a great deal about what is going on inside, especially the behavior and interaction of its electrons!
 Hence, susceptibility measurments became an important tool in material science, to characterize the magnetic behavior of newly discovered materials. You may compare it to taking the fingerprints of an unknown person! []
-Wouldn't it be interesting to take the "magnetic fingerprint" of a mineral or a rock?! Well, such measurements are usually done with sophisticated equipment, e.g. a vibrating sample magnetometer, and the sample being cooled with liquid helium.  But maybe we can set up a simpler experiment? 
+Wouldn't it be interesting to take the "magnetic fingerprint" of a mineral or a rock?! Well, such measurements are usually done with sophisticated equipment.  But maybe we can set up a simpler experiment? 
 
 # What is magnetic susceptibility?
 When a magnetic field penetrates a material, the material responds by producing an additional internal  magnetic field. However, the strength of the created field depends on the material. Also, there are two possible directions in which this field can point: Either it points in the same direction as the external field, therefore amplifying it. In this case, we consider the material as  "paramagnetic". Or it points in the opposite direction, therefore weakening it, in which case the term "diamagnetic" is used. 
@@ -18,7 +18,7 @@ We can easily convert between $\chi$ and $\mu_r$ by adding/substracting 1:
 
 $$B_0 + B_0 \cdot \chi = B_0 µ_r \rightarrow µ_r = \chi +1  $$
 
-# Measurement of magnetic susceptibility?
+# Methods
 
 How to measure the magnetic field $B_M$ inside (!) the material? That sounds absurd at first! Its not like we can just use a sensor probe and magically phase it through the sample (without any collission, as if the probe was a ghost) to read off the field inside the sample. 
 
@@ -48,18 +48,16 @@ $$f_{empty} = f_{ref} + \Delta f_{empty}= f_{ref} + 2 f_{B,empty} = 485.4 kHz $$
 $$f_{full} = f_{ref} + \Delta f_{full}= f_{ref} + 2 f_{B,full} = 482.7 kHz $$
 
 # Results
-From that, we can directly determine the relative permeability of the sample, by using the resonance-frequency formula of a Colpitts oscillator: 
-f=…
-Where capcity C of the used capacitors is 500 pF. We can solve for the inductance L:
-L=
-If the only thing changing in our setup is the medium inside the coil, while everything else remains unchanged, then the relative permeability can simply be obtained from the ratio of the inductances. :
-µr=L/L0
+From the measured frequencies, we first calculate the inductance of the coil in both cases (empty/sample inserted) by using the formula for the resonance frequency of the Colpitts oscillator:
 
-Iron content quantification
-Instead of calculating L0 with an approximation, we just measure it via the frequency. Its the inductance of the empty coil! 
+$$f = {{1}\over{\pi \sqrt{2LC}}} \rightarrow L={{1}\over{2 \pi f^2 C}}$$
 
+The capcity $C$ of the used capacitors is 4.7 nF. This gives us the inductances: $L_{empty}$ =45.76 µH and $L_{full}$ =46.27 µH
 
- I rather prefer a more empirical approach: Assuming that nothing else than the Medium inside the coil changes, we can simplify:
+If the only thing changing in the setup is the medium inside the coil, while everything else remains fixed, then the relative permeability is simply given by the ratio of the inductances:
 
-Where L0, the inductance of the empty coil, can be measured via the resonance frequency.
- 
+$$\mu_r= L_{full}/L_{empty} = 1.011$$
+
+$$\rightarrow \chi = \mu_r - 1 = 0.011$$
+
+# Discussion
