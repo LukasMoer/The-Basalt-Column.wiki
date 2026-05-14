@@ -34,7 +34,12 @@ There are several ways to achieve this change over time. One option is to switch
 In this experiment, we will use the latter approach. Moreover, instead of using two coils -one for generating the external magentic field and one for detecting the magnetic field of the sample - we can let a single coil do both jobs.
 
 # Setup
-The setup consists of a coil that is incorporated into an electric LC circuit.  Such a circuit consists of an inductor (our coil) with a given inductance L, which is a characteristic parameter of the coil and a capacitor. A LC circuit is an electric resonator, the voltage can oscillate at a resonant frequency $f_0$. You may compare it to the pendulum of a clock. Just like pendulum, you still need to supply it with power to keep it oscillating. Furthermore, the drive has to "push" the system just in the right moment of each cycle. This is done by some feedback. Only with all these components, you get a complete electric oscillator, just like a pendulum with escapement and spring makes a complete clock. There are various ways to design such an electric oscillator circuit. For this setup, I choose the Colpitts-Oscillator circuit by Paul Falstad.
+The setup consists of a coil that is incorporated into an electric LC circuit.  Such a circuit consists of an inductor (our coil) with a given inductance L, which is a characteristic parameter of the coil and a capacitor. A LC circuit is an electric resonator, the voltage can oscillate at a resonant frequency $f_0$. You may compare it to the pendulum of a clock. Just like pendulum, you still need to supply it with power to keep it oscillating. Furthermore, the drive has to "push" the system just in the right moment of each cycle. This is done by some feedback. Only with all these components, you get a complete electric oscillator, just like a pendulum with escapement and spring makes a complete clock. There are various ways to design such an electric oscillator circuit. For this setup, I choose the Colpitts-Oscillator circuit provided by Paul Falstad.
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/induction/diagram.jpg" width=300 align="center"></p>
+<p align="center"><i>Circuit diagram of the used Colpitts oscillator.</i></p>
+
 
 The resonant frequency depends on the coils’s inductance L, which, in turn, depends on the magnetic properties of the medium inside the coil, according to the formula below. When we insert a material with a certain relative permeability μr, we can measure a frequency shift of the oscillation. To place the sample inside the coil, the material is first crushed into small fragments and then packed into a small cylindrical vial. The vial can then be inserted neatly into the coil. 
 
@@ -51,7 +56,17 @@ $$f_{B} = {{\Delta f}\over{2}} $$
 
 To make use of this, I built a second Colpitts oscillator as a reference source. I aimed to build an exact copy of the original, but fine-tuning the copies frequency turned out to be difficult, and the closest I could achieve was  $f_{ref}$= 473.4 $\pm$ 10 kHz. 
 Finally, I combined the outputs of both Colpitts circuits using diodes. 
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/induction/setup.jpg" width=400 align="center"></p>
+<p align="center"><i>The completed circuit</i></p>
+
 The shift in frequency is far better to read off now. 
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/induction/schwebung.gif" width=300 align="center"></p>
+<p align="center"><i>The modulated signal reacts more sensitive to a frequency shift. Oscilloscope settings: 0.1ms/div, 1 V/div</i></p>
+
 The beat frequency $f_{B,empty}$ without the sample inserted was 6.5 kHz. After inserting the sample, the beat frequency $f_{B,full}$ was 4.6 kHz. Using our reference oscillator frequency  473.4 kHz as a starting point, we can now now add the differences:
 
 $$f_{empty} = f_{ref} + \Delta f_{empty}= f_{ref} + 2 f_{B,empty} = 485.4 kHz $$
