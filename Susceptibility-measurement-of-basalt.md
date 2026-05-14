@@ -34,7 +34,13 @@ The setup consists of a coil that is incorporated into an electric LC circuit.  
 The resonant frequency depends on the coils’s inductance L, which, in turn, depends on the magnetic properties of the medium inside the coil, according to the formula below. When we insert a material with a certain relative permeability μr, we can measure a frequency shift of the oscillation. To place the sample inside the coil, the material is first crushed into small fragments and then packed into a small cylindrical vial. The vial can then be inserted neatly into the coil. 
 
 ### A cool trick to measuring tiny frequency shifts
-I measured the signal with an oscilloscope. When the coil is empty, the frequency is f= 483.4 $\pm$ 9 kHz. Upon inserting the sample, the change of frequency was merely around 1%! But there is a popular trick to measure tiny frequency changes, one commonly used in metal detectors: the phenomenon of beats. If we add two signals with nearly the same frequency, the result is a signal where the amplitude itself is slowly oscillating or „modulated“. The envelope of the resulting signal has a low frequency $f_B$ which only depends on the difference $\Delta f$ between the two original frequencies. Most importantly, it is much easier to measure.  
+I measured the signal with an oscilloscope. When the coil is empty, the frequency is f= 483.4 $\pm$ 9 kHz. Upon inserting the sample, the change of frequency was merely around 1%! 
+
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/induction/probe.gif" width=300 align="center"></p>
+<p align="center"><i>The frequency just changes by less than 1% when the sample is inserted in the coil</i></p>
+
+But there is a popular trick to measure tiny frequency changes, one commonly used in metal detectors: the phenomenon of beats. If we add two signals with nearly the same frequency, the result is a signal where the amplitude itself is slowly oscillating or „modulated“. The envelope of the resulting signal has a low frequency $f_B$ which only depends on the difference $\Delta f$ between the two original frequencies. Most importantly, it is much easier to measure.  
 
 $$f_{B} = {{\Delta f}\over{2}} $$
 
