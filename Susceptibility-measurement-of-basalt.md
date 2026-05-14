@@ -1,3 +1,8 @@
+<p align="center">
+<img  src="https://github.com/LukasMoer/The-Basalt-Column/blob/main/induction/title.jpg" width=450 align="center"></p>
+
+
+
 The idea behind magnetic susceptibility measurements is quite simple: We take a material, expose it to a magnetic field, and ask the question: How does it respond? From that, we can already learn a great deal about what is going on inside, especially the behavior and interaction of its electrons!
 Hence, susceptibility measurments became an important tool in material science, to characterize the magnetic behavior of newly discovered materials. You may compare it to taking the fingerprints of an unknown person! []
 Wouldn't it be interesting to take the "magnetic fingerprint" of a mineral or a rock?! Well, such measurements are usually done with sophisticated equipment.  But maybe we can set up a simpler experiment? 
