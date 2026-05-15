@@ -97,9 +97,24 @@ $$\mu_r= L_{full}/L_{empty} = 1.011$$
 
 $$\rightarrow \chi = \mu_r - 1 = 0.011$$
 
-# Discussion
 
-#References
+# Discussion
+We can use this result to estimate the sample's iron content, or more precisely, its content of the iron mineral magnetite. To do this, we make the simplyfying assumption that magnetite is the only mineral in our sample that is primarily responsible for its susceptibility. 
+Since magnetite occupies only a small fraction of the sample’s total volume (the rest is air and non-magnetic rock constituents), its magnetic response is effectively diluted by the surrounding non-magnetic minerals of basalt and air. The ratio of the sample's susceptibility to the magnetites susceptibility should give us the volume fraction $\phi_{Mag}$ of magnetite. The value for the susceptibility of pure magnetite, $\chi_{Mag}$=4 can be looked up in literature [6]. I also determined the sample's volume (=volume inside the cylindrical coil) to be 25 cm³.
+
+$$\phi_{Mag}={{V_{Mag}}\over{V_{Sample}}} = {{\chi_{Mag}}\over{\chi_{Sample}}}$$
+
+$$\rightarrow V_{Mag} = V_{Sample} {{\chi_{Mag}}\over{\chi_{Sample}}} = 25 cm^3 {{4}\over{0.011}} = 0.07 cm^3$$
+
+In literature [7], the densitiy of pure magnetite is reported as $\rho_{Mag}$=5.18.We can use this value to convert the volume into the respective mass:
+
+$$m_{Mag} =   V_{Mag} \cdot  \rho_{Mag} = 0.36 g$$
+
+I weighted the amount of basalt in the sample with a scale. It's 18.1 g.Therefore, the magnetite mass fraction $w$ in the examined basalt rock is:
+
+$$w = m_{Mag} / m_{Basalt} = 0.36 g / 18.1 g = 2.0 \\%%$$
+
+# References
 
 [1] Mugiraneza, S., & Hallas, A. M. (2022). Tutorial: a beginner’s guide to interpreting magnetic susceptibility data with the Curie-Weiss law. Communications Physics, 5(1). https://doi.org/10.1038/s42005-022-00853-y
 
@@ -111,5 +126,8 @@ $$\rightarrow \chi = \mu_r - 1 = 0.011$$
 
 [5] Sedlačková, K., Sitek, J., Novák, P., & Dekan, J. (2021). Analysis of Mount Etna’s volcanic rocks. Journal of Electrical Engineering, 72(2), 106–112. https://doi.org/10.2478/jee-2021-0014
 
+[6] Kiss, J., Szarka, L., & Prácser, E. (2005). Second‐order magnetic phase transition in the Earth. Geophysical Research Letters, 32(24). https://doi.org/10.1029/2005gl024199
+
+[7] Bonewitz, R. (2023). Rocks & Minerals: The Definitive Visual Guide. DK Publishing (Dorling Kindersley).
 
 
