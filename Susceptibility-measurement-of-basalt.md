@@ -114,6 +114,8 @@ I weighted the amount of basalt in the sample with a scale. It's 18.1 g.Therefor
 
 $$w = m_{Mag} / m_{Basalt} = 0.36 g / 18.1 g = 2.0 \\%%$$
 
+For comparison: Basalt is reported to have a magnetite content of 2% to 5% [6]. Specimen from the same locality as our sample are reported to have a slightly higher magnetite content of 3.9%-5.8% [5]
+
 # References
 
 [1] Mugiraneza, S., & Hallas, A. M. (2022). Tutorial: a beginner’s guide to interpreting magnetic susceptibility data with the Curie-Weiss law. Communications Physics, 5(1). https://doi.org/10.1038/s42005-022-00853-y
